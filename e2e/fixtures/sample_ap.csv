@@ -1,0 +1,3 @@
+invoice_no,invoice_date,vendor_name,vendor_gstin,hsn_sac,taxable_amount,cgst,sgst,igst,total_amount,ledger_code,cost_center
+SAMPLE-AP-001,2026-11-05,Tata Consultancy Services Ltd,27AAACT2727Q1ZW,998314,10000,900,900,0,11800,5100,TECH
+SAMPLE-AP-002,2026-11-06,Infosys Cloud Systems,29AAACI4781P1ZV,998313,20000,0,0,3600,23600,5110,OPS

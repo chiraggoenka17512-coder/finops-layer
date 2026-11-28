@@ -1,0 +1,15 @@
+{
+  "name": "finops-layer-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {},
+  "scripts": {
+    "test": "node run_e2e.mjs --tier all",
+    "validate": "node run_e2e.mjs --validate",
+    "dry-run": "node run_e2e.mjs --dry-run --tier all"
+  }
+}

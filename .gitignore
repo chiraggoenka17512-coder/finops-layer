@@ -1,0 +1,36 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime data & local databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+/data/watch/
+/backend/data/
+
+# Logs & temp
+*.log
+tmp/
+.tmp/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

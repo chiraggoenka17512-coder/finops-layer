@@ -1,0 +1,29 @@
+{
+  "period": "2026-11",
+  "entries": [
+    {
+      "period": "2026-11",
+      "supplier_gstin": "27AAACT2727Q1ZW",
+      "supplier_name": "Tata Consultancy Services Ltd",
+      "invoice_no": "SAMPLE-AP-001",
+      "invoice_date": "2026-11-05",
+      "taxable_amount": 10000,
+      "cgst": 900,
+      "sgst": 900,
+      "igst": 0,
+      "total_amount": 11800
+    },
+    {
+      "period": "2026-11",
+      "supplier_gstin": "29AAACI4781P1ZV",
+      "supplier_name": "Infosys Cloud Systems",
+      "invoice_no": "SAMPLE-AP-002",
+      "invoice_date": "2026-11-06",
+      "taxable_amount": 18000,
+      "cgst": 0,
+      "sgst": 0,
+      "igst": 3240,
+      "total_amount": 21240
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "v1",
+  "effective_date": "2024-04-01",
+  "source_notification": "CBIC-Notification-11/2017-CT(Rate)",
+  "rules": [
+    {
+      "hsn_sac": "998314",
+      "description": "IT design and development services",
+      "rate_pct": 18,
+      "effective_date": "2024-04-01",
+      "notification_ref": "CBIC-11/2017"
+    },
+    {
+      "hsn_sac": "998313",
+      "description": "IT consulting services",
+      "rate_pct": 18,
+      "effective_date": "2024-04-01",
+      "notification_ref": "CBIC-11/2017"
+    },
+    {
+      "hsn_sac": "8471",
+      "description": "Laptops and ADP machines",
+      "rate_pct": 18,
+      "effective_date": "2024-04-01",
+      "notification_ref": "CBIC-11/2017"
+    },
+    {
+      "hsn_sac": "996311",
+      "description": "Food and catering",
+      "rate_pct": 5,
+      "effective_date": "2024-04-01",
+      "notification_ref": "CBIC-11/2017"
+    },
+    {
+      "hsn_sac": "996511",
+      "description": "Road freight transport services",
+      "rate_pct": 12,
+      "effective_date": "2024-04-01",
+      "notification_ref": "CBIC-11/2017"
+    }
+  ]
+}

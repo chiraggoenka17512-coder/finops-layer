@@ -1,0 +1,175 @@
+{
+  "version": "v1",
+  "effective_date": "2024-07-01",
+  "source_notification": "CBIC Master GST Rate Schedule (Notifications 01/2017-CT(R), 02/2017-CT(R), 11/2017-CT(R), 12/2017-CT(R) as amended)",
+  "rules": [
+    {
+      "hsn_sac": "490110",
+      "description": "Printed books, brochures, leaflets and similar printed matter",
+      "rate_pct": 0.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "02/2017-Central Tax (Rate) S.No. 119"
+    },
+    {
+      "hsn_sac": "996111",
+      "description": "Exempt educational and vocational training services",
+      "rate_pct": 0.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "12/2017-Central Tax (Rate) Entry 66"
+    },
+    {
+      "hsn_sac": "997111",
+      "description": "Exempt financial intermediation and interest on corporate credit",
+      "rate_pct": 0.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "12/2017-Central Tax (Rate) Entry 27"
+    },
+    {
+      "hsn_sac": "996511",
+      "description": "Goods Transport Agency (GTA) road freight services (no ITC)",
+      "rate_pct": 5.0,
+      "effective_date": "2022-07-18",
+      "notification_ref": "11/2017-CT(R) as amended by 03/2022-CT(R)"
+    },
+    {
+      "hsn_sac": "996311",
+      "description": "Restaurant, catering and staff meal services",
+      "rate_pct": 5.0,
+      "effective_date": "2017-11-15",
+      "notification_ref": "11/2017-CT(R) as amended by 46/2017-CT(R)"
+    },
+    {
+      "hsn_sac": "996411",
+      "description": "Local passenger cab and employee transport services (non-AC/economy)",
+      "rate_pct": 5.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 8(vi)"
+    },
+    {
+      "hsn_sac": "090230",
+      "description": "Packaged tea and pantry supplies for office consumption",
+      "rate_pct": 5.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. I"
+    },
+    {
+      "hsn_sac": "482010",
+      "description": "Registers, account books, note books, order books and office stationery",
+      "rate_pct": 12.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. II"
+    },
+    {
+      "hsn_sac": "491110",
+      "description": "Trade advertising material and commercial catalogues",
+      "rate_pct": 12.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. II"
+    },
+    {
+      "hsn_sac": "996322",
+      "description": "Business travel hotel accommodation (up to INR 7,500/day)",
+      "rate_pct": 12.0,
+      "effective_date": "2019-10-01",
+      "notification_ref": "11/2017-CT(R) as amended by 20/2019-CT(R)"
+    },
+    {
+      "hsn_sac": "996512",
+      "description": "Goods Transport Agency (GTA) road freight services (with ITC)",
+      "rate_pct": 12.0,
+      "effective_date": "2022-07-18",
+      "notification_ref": "11/2017-CT(R) as amended by 03/2022-CT(R)"
+    },
+    {
+      "hsn_sac": "998314",
+      "description": "IT design, development, cloud infrastructure and SaaS hosting services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 21(ii)"
+    },
+    {
+      "hsn_sac": "998311",
+      "description": "Management consulting and IT advisory services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 21(ii)"
+    },
+    {
+      "hsn_sac": "998222",
+      "description": "Accounting, auditing, bookkeeping and tax consultancy services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 20"
+    },
+    {
+      "hsn_sac": "998361",
+      "description": "Advertising agency and digital marketing services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 21(ii)"
+    },
+    {
+      "hsn_sac": "997331",
+      "description": "Licensing services for right to use computer software and IP",
+      "rate_pct": 18.0,
+      "effective_date": "2021-10-01",
+      "notification_ref": "11/2017-CT(R) as amended by 06/2021-CT(R)"
+    },
+    {
+      "hsn_sac": "847130",
+      "description": "Portable automatic data processing machines (laptops, <= 10 kg)",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. III"
+    },
+    {
+      "hsn_sac": "847150",
+      "description": "Processing units, servers and desktop computing hardware",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. III"
+    },
+    {
+      "hsn_sac": "851762",
+      "description": "Networking equipment, routers, switches and telecom apparatus",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. III"
+    },
+    {
+      "hsn_sac": "998599",
+      "description": "Other business support, housekeeping and facility services n.e.c.",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 23(iii)"
+    },
+    {
+      "hsn_sac": "998413",
+      "description": "Telecommunications, leased line and enterprise internet services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 22"
+    },
+    {
+      "hsn_sac": "997212",
+      "description": "Commercial office space rental and leasing services",
+      "rate_pct": 18.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "11/2017-Central Tax (Rate) Entry 16"
+    },
+    {
+      "hsn_sac": "841510",
+      "description": "Air conditioning machines for commercial office premises",
+      "rate_pct": 28.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. IV"
+    },
+    {
+      "hsn_sac": "850720",
+      "description": "Industrial lead-acid storage and UPS backup batteries",
+      "rate_pct": 28.0,
+      "effective_date": "2017-07-01",
+      "notification_ref": "01/2017-Central Tax (Rate) Sch. IV"
+    }
+  ]
+}

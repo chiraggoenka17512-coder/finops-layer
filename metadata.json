@@ -1,0 +1,5 @@
+{
+  "name": "FinOps Layer",
+  "description": "Agent-Native Finance Operating Layer for Indian GST compliance, GSTR-2B reconciliation, sandbox batching, live file watching, and supervised ledger automation.",
+  "requestFramePermissions": ["microphone"]
+}

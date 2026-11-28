@@ -1,0 +1,14 @@
+services:
+  finops-layer:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      PORT: "3000"
+      DATA_DIR: "/app/data"
+      WATCH_DIRS: "/app/data/watch"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

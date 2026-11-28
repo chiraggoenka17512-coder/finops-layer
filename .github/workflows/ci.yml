@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  build-and-e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - name: Run E2E Suite
+        env:
+          PORT: "3099"
+          DATA_DIR: "/tmp/finops-ci-data"
+          WATCH_DIRS: "/tmp/finops-ci-data/watch"
+          OPERATOR_USER: "operator"
+          OPERATOR_PASS: "operator123"
+          LEAD_USER: "lead"
+          LEAD_PASS: "lead123"
+        run: |
+          mkdir -p /tmp/finops-ci-data/watch
+          npx tsx server.ts &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID || true" EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3099/api/health >/dev/null 2>&1; then break; fi
+            sleep 0.5
+          done
+          node e2e/run_e2e.mjs --base-url http://127.0.0.1:3099 --watch-dir /tmp/finops-ci-data/watch --tier all
